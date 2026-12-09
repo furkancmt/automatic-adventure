@@ -1,0 +1,33 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Paylaşım paketi</title>
+<style>
+body{margin:0;font:16px system-ui,sans-serif;background:#F3F5F9;color:#1F2430}
+header{background:#1B2440;color:#fff;padding:14px 18px;border-bottom:4px solid #E5322D}
+header b{font-size:20px}header small{display:block;color:#AEB8D4}
+main{max-width:760px;margin:auto;padding:12px}
+.card{background:#fff;border:1px solid #DDE2EC;border-radius:12px;padding:14px;margin-bottom:14px}
+h2{margin:0 0 4px;color:#1B2440;font-size:19px}h3{margin:0 0 4px}.meta{color:#6B7385;font-size:14px;margin-bottom:8px}
+.pl{border-left:5px solid #ccc;padding:6px 0 6px 12px;margin-top:14px}.pl p{margin:2px 0 8px;color:#6B7385;font-size:14px}
+.youtube{border-color:#E5322D}.tiktok{border-color:#25A6B8}.instagram{border-color:#B83FA0}
+.fh{display:flex;align-items:center;gap:10px}.fh b{flex:1}.c{color:#6B7385;font-size:13px}.bad{color:#C4241F;font-size:13px;font-weight:600}
+button{font:inherit;font-weight:600;border:0;border-radius:8px;padding:8px 12px;background:#E5322D;color:#fff}
+pre{white-space:pre-wrap;word-break:break-word;background:#F3F5F9;border-radius:8px;padding:10px;margin:6px 0 10px;font:inherit}
+.dl{display:inline-block;margin:4px 0;padding:8px 12px;background:#E6EBF7;color:#1B2440;border-radius:8px;text-decoration:none;font-weight:600}
+</style></head><body>
+<header><b>▶ Paylaşım paketi</b><small>Her platform için hazır metinler. Kopyala, uygulamaya yapıştır.</small></header>
+<main><section class="card"><h2>Tavşan ile Kaplumbağa</h2><div class="meta">Dosya: 0aa9-1.mp4 · Planlanan zaman: 2026-12-14 18:00</div><div class="pl youtube"><h3>YouTube</h3><p>Program yükler. Elle yüklemek istersen YouTube Studio&#x27;da &quot;Video yükle&quot; de, aşağıdakileri yapıştır.</p><div class="fh"><b>Başlık</b><span class="c">21 karakter</span><button onclick="kopyala(this)" data-t="t1">Kopyala</button></div><pre id="t1">Tavşan ile Kaplumbağa</pre><div class="fh"><b>Açıklama</b><span class="c">33 karakter</span><button onclick="kopyala(this)" data-t="t2">Kopyala</button></div><pre id="t2">Yarışı izliyoruz.
+
+#çocuk #hikaye</pre><div class="fh"><b>Etiketler</b><span class="c">13 karakter</span><button onclick="kopyala(this)" data-t="t3">Kopyala</button></div><pre id="t3">masal, tavşan</pre></div><div class="pl tiktok"><h3>TikTok</h3><p>TikTok uygulamasında + düğmesine bas, videoyu seç, aşağıdaki metni açıklama kutusuna yapıştır.</p><div class="fh"><b>Metin</b><span class="c">37 karakter</span><button onclick="kopyala(this)" data-t="t4">Kopyala</button></div><pre id="t4">Tavşan ile Kaplumbağa
+
+#çocuk #hikaye</pre></div><div class="pl instagram"><h3>Instagram</h3><p>Instagram&#x27;da + düğmesine, sonra Reel&#x27;e bas, videoyu seç, aşağıdaki metni açıklama kutusuna yapıştır.</p><div class="fh"><b>Metin</b><span class="c">56 karakter</span><button onclick="kopyala(this)" data-t="t5">Kopyala</button></div><pre id="t5">Tavşan ile Kaplumbağa
+
+Yarışı izliyoruz.
+
+#çocuk #hikaye</pre></div></section></main>
+<script>
+function eski(t,ok){var a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();
+ try{document.execCommand("copy");ok()}catch(e){alert("Kopyalanamadı, metni elle seç")}document.body.removeChild(a)}
+function kopyala(b){var t=document.getElementById(b.dataset.t).innerText;
+ var ok=function(){b.textContent="Kopyalandı ✔";setTimeout(function(){b.textContent="Kopyala"},1500)};
+ if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,function(){eski(t,ok)})}else{eski(t,ok)}}
+</script></body></html>
